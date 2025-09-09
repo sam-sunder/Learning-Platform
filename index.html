@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Learning Portal</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins';
+      height: 100%;
+    }
+
+    .navbar {
+      background: #007bff;
+      border-bottom: 1px solid black;
+      padding: 10px 20px;
+      height: 32px;
+    }
+    
+    .navbar .logo {
+      display: inline;
+      font-family: 'Sora';
+      font-size: 22px;
+      font-weight: bold;
+      color: white;
+      text-decoration: none;
+    }
+
+    .navbar .links {
+      display: inline-block;
+      text-align: center;
+      width: 70%;
+    }
+
+    .navbar .links a {
+      text-decoration: none;
+      margin: 0 5px;
+      color: white;
+      padding: 8px 16px;
+    }
+
+    .navbar .links a:hover {
+      color: black;
+      background-color: white;
+      border-radius: 8px;
+    }
+
+    .navbar .right {
+      display: inline-block;
+    }
+
+    .navbar .right a {
+      text-decoration: none;
+      margin-left: 10px;
+      border-radius: 8px;
+      color: white;
+      padding: 8px 16px;
+    }
+    .navbar .right a.btn-outline {
+      border: 1px solid #007bff;
+      background-color: white;
+      color: black;
+    }
+    .navbar .right a.btn-outline:hover {
+      background-color: #007bff;
+      border-color: white;
+      color: white;
+    }
+
+    .navbar .right a:hover{
+      color: black;
+      background-color: white;
+    }
+
+    #searchBox {
+      display: inline;
+    }
+
+    #searchBox input {
+      padding: 5px;
+      border-radius: 4px;
+      border: none;
+      padding: 8px;
+      width: 200px;
+    }
+
+    .search-submit {
+      padding: 5px 10px;
+      border: none;
+      border-radius: 4px;
+      background-color: #14e1aa;
+      padding: 8px 16px;
+      color: white;
+      cursor: pointer;
+    }
+
+    .search-submit:hover {
+      background-color: white;
+      border: #007bff solid 1px;
+      color: #007bff;
+    }
+
+    .content {
+      height: calc(100vh - 303px);
+    }
+
+    .heading {
+      width: 50%;
+      height: 100%;
+      display: inline-block;
+      padding: 0 30px;
+      margin-top: 60px;
+      vertical-align: top;
+    }
+
+    #heading-txt {
+      font-size: 34px;
+      font-weight: bold;
+    }
+
+    #description-txt {
+      font-size: 18px;
+    }
+
+    .footer {
+      background: #000;
+      color: #fff;
+      padding: 20px;
+      font-size: 14px;
+      height: 210px;
+    }
+    .footer-link {
+      text-decoration: none;
+      color: white;
+    }
+    .footer-link:hover {
+      color: #007bff;
+    }
+    .footer-txt {
+      font-family: 'Sora';
+      text-decoration: underline;
+      text-decoration-color: white;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+      font-size: 20px;
+    }
+
+    .footer .column {
+      width: 25%;
+      vertical-align: top;
+      display: inline-block;
+      padding: 10px;
+    }
+
+    .footer h3 {
+      color: #007bff;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <a href="#" class="logo">Learning Portal</a>
+    <div class="links">
+      <a href="#">Home</a>
+      <a href="about.html">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact Us</a>
+      <div id="searchBox" style="width: 100%;">
+        <input type="text" placeholder="Search Keywords..." class="ml-auto">
+        <button class="search-submit">Search</button>
+      </div>
+    </div>
+    <div class="right">
+      <a href="login.html">Login</a>
+      <a href="register.html" class="btn-outline">Register</a>
+    </div>
+  </div>
+
+  <div class="content" style="color: black;">
+    <div class="heading">
+      <p id="heading-txt">
+        <span style="font-family: 'Sora';">Master your</span>
+        <span style="font-family: 'Sora'; background-color: #007bff; color: white; padding: 5px; border-radius: 8px;">Skills</span>, <br>
+        <span style="font-family: 'Sora'; background-color: #007bff; color: white; padding: 5px; border-radius: 8px;">Learn</span>
+        <span style="font-family: 'Sora';">without Limits</span>
+      </p>
+    </div><div style="width: 45%; display: inline-block;">
+      <img src="main.jpg" style="width: 80%;">
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="column" style="width: 15%;">
+      <h3 class="footer-txt">Links</h3>
+      <ul style="font-size: 15px; margin-left: -10px;">
+        <li style="margin-bottom: 5px;"><a href="#" class="footer-link">Home</a></li>
+        <li style="margin-bottom: 5px;"><a href="#" class="footer-link">Services</a></li>
+        <li style="margin-bottom: 5px;"><a href="#" class="footer-link">About Us</a></li>
+      </ul>
+      <br><br>
+    </div>
+    <div class="column" style="width: 30%;">
+      <h3 class="footer-txt">Contact</h3>
+      <p>Email: samsunderch@gmail.com</p>
+      <p>Phone: 91234456789</p>
+      <p>Address: QIS College of Engineering & Technology</p>
+    </div>
+    <div class="column" style="width: 25%;">
+      <h3 class="footer-txt">Follow Us</h3>
+      <ul style="font-size: 15px; margin-left: -10px;">
+        <li style="margin-bottom: 5px;"><a href="#" class="footer-link">Instagram</a></li>
+        <li style="margin-bottom: 5px;"><a href="#" class="footer-link">Github</a></li>
+        <li style="margin-bottom: 5px;"><a href="#" class="footer-link">LinkedIn</a></li>
+      </ul>
+    </div>
+    <div class="column" style="width: 20%;">
+      <h3 class="footer-txt">Author</h3>
+      <p style="color: white;">Made with 💖 by &nbsp;
+        <a href="https://www.hackerrank.com/profile/samsunderch" style="background-color: #007bff; color: white; padding: 5px 10px; border-radius: 12px; font-family: 'Sora';">Sam</a>
+      </p>
+    </div>
+  </div>
+
+</body>
+</html>
